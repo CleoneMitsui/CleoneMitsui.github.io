@@ -38,6 +38,6 @@ author_profile: false
 <h2 class="manuscripts-heading">Doctoral dissertation</h2>
 
 <div class="dissertation-entry">
-  <p><i>Neither here nor there: how the political middle is perceived, misread, and judged</i> [Working title].</p>
-  <p>Doctoral dissertation in preparation, Osaka Metropolitan University.</p>
+  <p><i>Neither here nor there: how the political middle is perceived, misread, and judged</i>.</p>
+  <p>Doctoral dissertation submitted for preliminary examination, Osaka Metropolitan University.</p>
 </div>
